@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
   <defs>
     <linearGradient id="squircleGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#27282c" />
-      <stop offset="50%" stop-color="#212226" />
-      <stop offset="100%" stop-color="#1b1c20" />
+      <stop offset="0%" stop-color="#3d3e45" />
+      <stop offset="50%" stop-color="#36373e" />
+      <stop offset="100%" stop-color="#2f3036" />
     </linearGradient>
 
     <radialGradient id="faceBaseGrad" cx="0.48" cy="0.43" r="0.56">
@@ -291,9 +291,11 @@
       <path d="M 304,444 C 350,456 400,458 442,462 C 398,464 348,460 304,444 Z" fill="#b89a6c" opacity="0.8" />
 
       
-      <path d="M 532,442 C 578,418 634,416 678,446 C 632,424 578,426 532,442 Z" fill="#b29466" opacity="0.7" />
-      <path d="M 564,432 C 594,428 628,426 648,430 L 646,442 C 622,442 590,444 562,448 Z" fill="#0a0a0c" />
-      <path d="M 530,462 C 574,458 622,456 668,446 C 624,462 574,466 530,462 Z" fill="#b89a6c" opacity="0.8" />
+      <g transform="translate(972 0) scale(-1 1)">
+        <path d="M 294,434 C 344,414 402,418 446,442 C 402,426 346,422 294,434 Z" fill="#b29466" opacity="0.7" />
+        <path d="M 332,428 C 368,426 408,432 436,442 L 434,447 C 402,442 366,438 332,434 Z" fill="#0a0a0c" />
+        <path d="M 304,444 C 350,456 400,458 442,462 C 398,464 348,460 304,444 Z" fill="#b89a6c" opacity="0.8" />
+      </g>
 
       
       <g id="face-lips">
